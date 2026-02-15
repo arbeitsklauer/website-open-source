@@ -1,0 +1,29 @@
+{
+    "name": "silent-products-shop",
+    "version": "1.0.0",
+    "description": "Premium shop with backend, Discord bot integration, and email notifications",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "bot": "node bot.js",
+        "dev": "node server.js",
+        "init-db": "node initDatabase.js"
+    },
+    "keywords": [
+        "shop",
+        "ecommerce",
+        "discord",
+        "bot"
+    ],
+    "author": "Silent",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "sqlite3": "^5.1.6",
+        "discord.js": "^14.14.1",
+        "nodemailer": "^6.9.7",
+        "dotenv": "^16.3.1",
+        "cors": "^2.8.5",
+        "axios": "^1.6.2"
+    }
+}
